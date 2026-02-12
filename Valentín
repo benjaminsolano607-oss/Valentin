@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>San Valentín 💘</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 70px;
+      background-color: #ffe6ee;
+    }
+    h1 {
+      font-size: 2.3em;
+      color: #c9184a;
+    }
+    button {
+      font-size: 20px;
+      padding: 12px 28px;
+      margin: 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+    #no {
+      background-color: #6c757d;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<h1>¿Quieres ser mi San Valentín? 💖</h1>
+
+<button id="yes" onclick="decirSi()">Sí 💕</button>
+<button id="no" onclick="hacerGrande()">No 😅</button>
+
+<script>
+  let tamaño = 20;
+
+  function hacerGrande() {
+    tamaño += 15;
+    document.getElementById("no").style.fontSize = tamaño + "px";
+  }
+
+  function decirSi() {
+    document.body.innerHTML = `
+      <h1>Lo sabía mi amor ❤️</h1>
+      <p style="font-size: 1.3em; max-width: 600px; margin: auto;">
+        Aunque este 14 no se podrá pasar juntos lo celebraremos cuando nos veamos,
+        pero no quería pasar la fecha sin pedirle ser mi Valentín ♥️
+      </p>
+    `;
+  }
+</script>
+
+</body>
+</html>
